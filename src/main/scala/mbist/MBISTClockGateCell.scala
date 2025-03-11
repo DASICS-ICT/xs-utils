@@ -35,15 +35,16 @@ class MBISTClockGateCell extends Module{
   val dft = IO(new CGBroadcastSignals)
   val out_clock = IO(Output(Clock()))
 
-  private val _E = Mux(mbist.req, mbist.readen | mbist.writeen, E)
-  private val _TE = dft.cgen
+  // private val _E = Mux(mbist.req, mbist.readen | mbist.writeen, E)
+  // private val _TE = dft.cgen
 
-  val CG = Module(new STD_CLKGT_func)
-  CG.io.E := _E
-  CG.io.TE := _TE
-  CG.io.CK := clock
-  out_clock := CG.io.Q
-  CG.io.dft_l3dataram_clk := dft.l3dataram_clk
-  CG.io.dft_l3dataramclk_bypass := dft.l3dataramclk_bypass
+  // val CG = Module(new STD_CLKGT_func)
+  // CG.io.E := _E
+  // CG.io.TE := _TE
+  // CG.io.CK := clock
+  // out_clock := CG.io.Q
+  // CG.io.dft_l3dataram_clk := dft.l3dataram_clk
+  // CG.io.dft_l3dataramclk_bypass := dft.l3dataramclk_bypass
+  out_clock := clock
 }
 
