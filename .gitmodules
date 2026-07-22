@@ -1,6 +1,7 @@
 [submodule "dep/rocket-chip"]
 	path = dep/rocket-chip
-	url = https://github.com/OpenXiangShan-Nanhu/rocket-chip
+	url = https://github.com/DASICS-ICT/rocket-chip.git
+	branch = NanhuV5-FDI
 [submodule "dep/cde"]
 	path = dep/cde
 	url = https://github.com/chipsalliance/cde.git
