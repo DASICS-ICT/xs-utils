@@ -8,4 +8,7 @@ package object utils {
   type MimoQueue[T <: Data] = _root_.xs.utils.queue.MimoQueue[T]
   type OverrideableQueue[T <: Data] = _root_.xs.utils.queue.OverrideableQueue[T]
   type HasCircularQueuePtrHelper = _root_.xs.utils.queue.HasCircularQueuePtrHelper
+
+  type ClockGate = _root_.xs.utils.verilog.ClockGate
+  val ClockGate = _root_.xs.utils.verilog.ClockGate
 }
